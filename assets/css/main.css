@@ -3832,10 +3832,15 @@ input, select, textarea {
 			position: absolute;
 			right: 0;
 			top: 0;
-			width: 400px;
+			width: 60%;
 			padding: 0.75em 1.5em;
 			font-size: 1.3em;
 			background: rgba(0, 0, 0, 0.8);
+		}
+
+		#jquery-slideshow-container #jquery-slideshow li a span h3 {
+			color: #e0e0e0;
+			font-style: oblique;
 		}
 
 	/* Vertically center our buttons */
